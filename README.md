@@ -62,6 +62,8 @@ Other:
 ```
 
 Interrupt bits: `0` (T0 overflow), `1` (T0 compare).
+On dispatch: pushes PC, jumps to `0x4004`. Use `reti` to return.
+Masked if already in ISR (`int_active`).
 
 Examples:
 ```bash
@@ -219,4 +221,4 @@ Instruction semantics are derived from the [uCsim](https://github.com/danieldrot
 
 ## License
 
-GPL v2. See `LICENSE`.
+GPL v2.
